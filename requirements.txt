@@ -1,0 +1,6 @@
+# Runtime dependencies (tkinter is built-in with Python)
+# No additional packages needed to run the widget
+
+# Build dependencies (only needed for creating .exe)
+pyinstaller>=5.0.0
+
